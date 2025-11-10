@@ -4,11 +4,11 @@ One codebase → Web + Android + iOS
 
 ---
 
-## Installation
+## Installation & Run
 
 ```bash
 # Install Node.js first (from nodejs.org)
-cd D:\expo-demo
+cd D:\expo-demo\frontend
 npm install
 npx expo install react-dom react-native-web
 npx expo start
@@ -22,27 +22,24 @@ Press `w` for Web | Press `a` for Android
 
 **Android APK:**
 ```bash
+cd frontend
 npm install -g eas-cli
 npx eas-cli login
-      
-         username: tieke
-         passowrd: tieke@2025
-
 npx eas build:configure
 npx eas build -p android --profile preview
 ```
 
 **Web Build:**
 ```bash
+cd frontend
 npx expo export --platform web
-# Upload web-build/ folder to hosting
-
+# Upload dist/ folder to hosting
+```
 
 ---
 
 ## Docker (Web Version)
 
-**Build & Run:**
 ```bash
 docker build -t expo-demo-web .
 docker run -p 3000:3000 expo-demo-web
