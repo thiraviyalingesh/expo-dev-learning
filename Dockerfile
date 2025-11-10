@@ -4,14 +4,14 @@ FROM node:18-alpine
 # Set working directory
 WORKDIR /app
 
-# Copy package files
-COPY package*.json ./
+# Copy frontend package files
+COPY frontend/package*.json ./
 
 # Install dependencies
 RUN npm install
 
-# Copy all files
-COPY . .
+# Copy frontend files
+COPY frontend/ ./
 
 # Install web dependencies
 RUN npx expo install react-dom react-native-web
