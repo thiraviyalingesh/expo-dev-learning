@@ -1,0 +1,35 @@
+/* Desktop Header Layout: Logo LEFT | Nav CENTER | Search+Button RIGHT */
+
+@media (min-width: 768px) {
+  /* Show center navigation on desktop */
+  [data-header-center-nav] {
+    display: flex !important;
+  }
+
+  /* Show right section (search + button) on desktop */
+  [data-header-right-section] {
+    display: flex !important;
+  }
+
+  /* Hide hamburger menu on desktop */
+  [data-header-hamburger] {
+    display: none !important;
+  }
+}
+
+@media (max-width: 767px) {
+  /* Hide center nav on mobile */
+  [data-header-center-nav] {
+    display: none !important;
+  }
+
+  /* Hide right section on mobile */
+  [data-header-right-section] {
+    display: none !important;
+  }
+
+  /* Show hamburger on mobile */
+  [data-header-hamburger] {
+    display: flex !important;
+  }
+}
